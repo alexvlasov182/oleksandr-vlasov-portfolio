@@ -10,18 +10,18 @@ export const SITE = {
    *  language's strings while keeping their own date format. */
   locale: 'en',
   /** Site name — used in the header brand, <title>, and og:site_name. */
-  title: 'Astro Keel',
+  title: 'Oleksandr Vlasov',
   /** Default meta description for pages that don't set their own. */
-  description: 'A minimal, neutral, and modern portfolio and blog theme for Astro.',
+  description: 'Linux infrastructure, robotics operations, system administration and automation. Hands-on engineering projects and technical experience.',
   /** Description of the RSS feed at /rss.xml. */
-  rssDescription: 'Notes, essays, and release logs from Astro Keel.',
+  rssDescription: 'Technical notes on Linux infrastructure, robotics and automation.',
   /** Default social share image, relative to the site root (see public/). */
   ogImage: '/og.jpg',
   /** Post author, emitted in JSON-LD BlogPosting structured data.
    *  Leave empty ('') to omit the author field. */
-  author: 'Astro Keel',
+  author: 'Oleksandr Vlasov',
   /** Footer credit line. */
-  footerText: 'Built with Astro Keel.',
+  footerText: 'Linux Infrastructure · Robotics Operations · Automation',
 } as const;
 
 /** Icons bundled with the theme — see `src/components/SocialLinks.astro`. */
@@ -106,7 +106,6 @@ export type NavItem =
 export const NAV_ITEMS: readonly NavItem[] = [
   { href: '/', labelKey: 'nav.home' },
   { href: '/about/', labelKey: 'nav.about' },
-  { href: '/works/', labelKey: 'nav.works' },
-  { href: '/blog/', labelKey: 'nav.blog' },
-  { href: '/search/', labelKey: 'nav.search' },
+  { href: '/works/', label: 'Projects' },
+  { href: '/blog/', label: 'Technical Notes' },
 ];
