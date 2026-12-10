@@ -232,19 +232,19 @@ a:not(.brand, .button):hover {
   background: var(--color-accent);
 }
 
-.hero > * {
+.hero>* {
   animation: keel-enter 560ms ease both;
 }
 
-.hero > :nth-child(2) {
+.hero> :nth-child(2) {
   animation-delay: 90ms;
 }
 
-.hero > :nth-child(3) {
+.hero> :nth-child(3) {
   animation-delay: 180ms;
 }
 
-.hero > :nth-child(4) {
+.hero> :nth-child(4) {
   animation-delay: 270ms;
 }
 
@@ -258,7 +258,7 @@ a:not(.brand, .button):hover {
 }
 
 .page-head::after,
-.split-overview > div:first-child::after {
+.split-overview>div:first-child::after {
   content: '';
   display: block;
   width: 4.5rem;
@@ -397,8 +397,8 @@ p {
   position: absolute;
   top: 0;
   left: clamp(1.5rem, 3vw, 2.25rem);
-  width: 1px;
-  height: 2.25rem;
+  width: 16px;
+  height: 1.6rem;
   background: var(--color-accent);
 }
 
@@ -639,7 +639,7 @@ pre code {
   border: var(--hairline);
 }
 
-.post-nav > * {
+.post-nav>* {
   padding: clamp(1.25rem, 3vw, 2rem);
   background: var(--color-bg);
 }
@@ -801,7 +801,7 @@ pre code {
   min-height: 22rem;
 }
 
-.highlight-card > div {
+.highlight-card>div {
   padding: clamp(1.25rem, 3vw, 2rem);
 }
 
@@ -869,7 +869,7 @@ pre code {
   border-block: var(--hairline);
 }
 
-.prose-stack > * + * {
+.prose-stack>*+* {
   margin-top: var(--baseline);
 }
 
@@ -981,6 +981,7 @@ pre code {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   *,
   *::before,
   *::after {
@@ -1045,7 +1046,7 @@ pre code {
     grid-template-columns: 1fr;
   }
 
-  .post-nav > span {
+  .post-nav>span {
     display: none;
   }
 

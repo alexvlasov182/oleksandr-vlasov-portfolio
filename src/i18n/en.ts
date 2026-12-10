@@ -26,7 +26,7 @@ export const en = {
   'nav.label': 'Main navigation',
   'nav.brandHome': '{site} home',
   'theme.toggle': 'Toggle color theme',
-  'footer.notes': 'Notes',
+  'footer.notes': 'Technical notes',
   'social.label': 'Social links',
 
   // Pagination
@@ -41,7 +41,7 @@ export const en = {
   'home.readNotes': 'Read notes',
   'home.overviewLabel': 'Theme overview',
   'home.latestWorksEyebrow': 'Latest works',
-  'home.allWorks': 'All works',
+  'home.allWorks': 'All projects',
   'home.workTech': '{title} technology',
   'home.worksEmpty':
     'Add works under <code>src/content/works</code> to surface the latest projects here.',
@@ -51,9 +51,9 @@ export const en = {
     'Add blog entries under <code>src/content/blog</code> to surface the latest notes here.',
 
   // Blog index
-  'blog.title': 'Blog',
-  'blog.titlePaged': 'Blog · Page {page}',
-  'blog.eyebrow': 'Blog',
+  'blog.title': 'Technical Notes',
+  'blog.titlePaged': 'Technical Notes · Page {page}',
+  'blog.eyebrow': 'Technical notes',
   'blog.listLabel': 'Blog posts',
   'blog.tagsEyebrow': 'Tags',
   'blog.tagsNavLabel': 'Blog tags',
@@ -71,7 +71,7 @@ export const en = {
   'tag.allPosts': 'All posts',
 
   // Blog post
-  'post.eyebrow': 'Blog',
+  'post.eyebrow': 'Technical note',
   'post.readingTime': '{minutes} min read',
   'post.tocLabel': 'Table of contents',
   'post.contentsEyebrow': 'Contents',
@@ -80,7 +80,7 @@ export const en = {
   'post.next': 'Next',
   'post.relatedEyebrow': 'Related',
   'post.breadcrumbHome': 'Home',
-  'post.breadcrumbBlog': 'Blog',
+  'post.breadcrumbBlog': 'Technical Notes',
 
   // Comments (rendered only when GISCUS.enabled)
   'comments.eyebrow': 'Comments',
@@ -92,10 +92,10 @@ export const en = {
   'comments.noscript': 'Comments require JavaScript. They are hosted on GitHub Discussions.',
 
   // Works
-  'works.title': 'Works',
-  'works.eyebrow': 'Works',
-  'works.listLabel': 'Selected works',
-  'work.eyebrow': 'Work',
+  'works.title': 'Projects',
+  'works.eyebrow': 'Projects',
+  'works.listLabel': 'Selected projects',
+  'work.eyebrow': 'Project',
   'work.visit': 'Visit project',
   'work.repository': 'View repository',
   'work.stackEyebrow': 'Stack',
@@ -116,9 +116,9 @@ export const en = {
   'notFound.title': 'Page not found',
   'notFound.description': 'The page you were looking for does not exist.',
   'notFound.eyebrow': '404 — Not found',
-  'notFound.heading': 'This page drifted off course.',
+  'notFound.heading': 'Page not found.',
   'notFound.lead':
-    'The address may have moved, or it never existed. The keel lines below lead back to steady water.',
+    'The page may have moved or the address may be incorrect. Use the links below to continue.',
   'notFound.linksLabel': 'Recovery links',
   'notFound.home': 'Back home',
   'notFound.blog': 'Read the blog',

@@ -1,79 +1,81 @@
 ---
-// The prose on this page is placeholder copy — rewrite it as your own. It is
-// intentionally *not* in `src/i18n/`: the dictionary holds UI chrome, so a
-// translator isn't handed someone else's biography, and you don't have to open
-// a dictionary file to edit your own about page.
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { SITE } from '../../consts';
 import { t } from '../../i18n';
 ---
 
 <BaseLayout
   title={t('about.title')}
-  description={`About the author behind this ${SITE.title} site.`}
+  description={`About Oleksandr Vlasov: Linux infrastructure, robotics operations and software engineering background.`}
 >
   <section class="page-head section">
-    <p class="eyebrow">{t('about.eyebrow')}</p>
-    <h1>A measured profile for the person behind the work.</h1>
+    <p class="eyebrow">About</p>
+    <h1>Practical engineering, careful operations.</h1>
     <p class="lead">
-      This page is shaped for a concise biography, a working philosophy, and the handful of details
-      that help readers understand how you think.
+      I’m an engineer moving my career toward Linux infrastructure and robotics operations,
+      building practical administration skills through a dedicated lab and documented projects.
     </p>
   </section>
 
   <section class="section prose-grid">
     <div>
       <p class="eyebrow">Profile</p>
-      <h2>Quiet systems, clear writing, durable interfaces.</h2>
+      <h2>From software quality to Linux infrastructure.</h2>
     </div>
     <div class="prose-stack">
       <p>
-        I work across product strategy, interface systems, and technical writing. The common thread
-        is structure: making complex material easier to scan, trust, and maintain.
+        My professional background spans QA automation in regulated FinTech, software development
+        and open-source contribution. At QPLIX, I worked on automated end-to-end testing,
+        integration and regression testing, defect analysis and release processes. In software
+        development, I worked with React Native, React and web application tooling.
       </p>
       <p>
-        Astro Keel leaves room for this kind of context without forcing a loud personal brand.
-        Replace this placeholder with a specific background, current role, and the constraints that
-        shape your work.
+        I am now concentrating on Linux systems and infrastructure operations. My hands-on work
+        includes a virtualized RHEL environment, SSH hardening, SELinux, firewalld, systemd services
+        and a Python-based host health agent. I document what I build and the problems I solve.
+      </p>
+      <p>
+        I’m interested in junior Linux administration and infrastructure roles, as well as
+        robotics operations and technical support roles where reliable systems, testing and
+        troubleshooting matter.
       </p>
     </div>
   </section>
 
-  <section class="section" aria-label={t('about.ledgerLabel')}>
+  <section class="section" aria-label="Technical focus">
     <div class="about-ledger">
       <article>
         <span>01</span>
-        <h3>Current focus</h3>
-        <p>Designing lean content systems, portfolio surfaces, and editorial product pages.</p>
+        <h3>Linux & systems</h3>
+        <p>RHEL, openSUSE, Debian, SSH, systemd, SELinux, firewalld, KVM and libvirt.</p>
       </article>
       <article>
         <span>02</span>
-        <h3>Background</h3>
-        <p>
-          Experience spanning frontend implementation, design systems, and writing for technical
-          audiences.
-        </p>
+        <h3>Automation & tooling</h3>
+        <p>Python, Bash, Git, Docker, API testing and practical operational scripts.</p>
       </article>
       <article>
         <span>03</span>
-        <h3>Contact</h3>
-        <p>
-          Use this section for availability, collaboration preferences, or a direct contact route.
-        </p>
+        <h3>Robotics operations</h3>
+        <p>Robot testing, technical operations, teleoperations and system reliability.</p>
       </article>
     </div>
   </section>
 
   <section class="section prose-grid about-closing">
     <div>
-      <p class="eyebrow">Method</p>
-      <h2>Structure before surface.</h2>
+      <p class="eyebrow">Working approach</p>
+      <h2>Understand. Test. Document.</h2>
     </div>
     <div class="prose-stack">
       <p>
-        The theme treats the page like a working document: hierarchy first, rhythm second, visual
-        signature third. Fine rules, generous spacing, and type contrast carry the identity without
-        competing with the content.
+        I prefer understanding how a system behaves before changing it. I work methodically:
+        reproduce an issue, inspect logs and configuration, make a controlled change, verify the
+        result and document the outcome. I value clear communication, reliable procedures and
+        continuous learning.
+      </p>
+      <p>
+        My academic background is in Measurement and Control Engineering, which gave me an
+        engineering foundation in technical systems and measurement.
       </p>
     </div>
   </section>

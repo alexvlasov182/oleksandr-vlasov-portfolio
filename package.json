@@ -36,5 +36,7 @@
     "satori": "^0.47.1",
     "sharp": "^0.35.5",
     "typescript": "^6.0.3"
-  }
+  },
+  "description": "Personal portfolio focused on Linux infrastructure, robotics operations and practical engineering projects.",
+  "author": "Oleksandr Vlasov"
 }
